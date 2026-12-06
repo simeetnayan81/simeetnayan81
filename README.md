@@ -1,5 +1,5 @@
 <div align="center">
-  <img src="./assets/banner.svg" alt="Simeet Nayan, software engineer, ML systems, open source" width="100%" />
+  <img src="./assets/banner.svg" alt="Simeet Nayan, ML research engineer, AI assurance, safety, alignment, and reliable development" width="100%" />
 </div>
 
 <br />
@@ -38,24 +38,24 @@
 
 ## About
 
-I'm a software engineer at [Wells Fargo](https://www.wellsfargo.com) and a Software Engineering Specialist at [xAI](https://x.ai), working on improving the Grok model.
+I'm an ML Research Engineer at [Truth Audit Labs](https://truthauditlabs.ai), working on AI assurance, safety, alignment, and reliable development. I'm an ex-SWE at [Wells Fargo](https://www.wellsfargo.com).
 
-After hours I work on **open-source machine learning**: training libraries, the systems around models, and on-device ML.
+After hours I contribute to **open-source machine learning**: training libraries, ML systems, and infrastructure.
 
 <table>
   <tr>
     <td width="50%" valign="top">
       <h3>Work</h3>
       <ul>
-        <li><a href="https://www.wellsfargo.com"><b>Wells Fargo</b></a>: Software Engineer</li>
-        <li><a href="https://x.ai"><b>xAI</b></a>: Software Engineering Specialist, Grok</li>
+        <li><a href="https://truthauditlabs.ai"><b>Truth Audit Labs</b></a>: ML Research Engineer, AI assurance, safety, alignment, and reliable development</li>
+        <li><a href="https://www.wellsfargo.com"><b>Wells Fargo</b></a>: ex-SWE</li>
       </ul>
     </td>
     <td width="50%" valign="top">
       <h3>After hours</h3>
       <ul>
         <li>Open source: PyTorch RL, Ignite, Ray, MLX</li>
-        <li>ML systems: environments, retrieval, on-device ML</li>
+        <li>ML systems and infra: environments, retrieval</li>
         <li>Writing and paper implementations</li>
       </ul>
     </td>
@@ -65,9 +65,9 @@ After hours I work on **open-source machine learning**: training libraries, the 
 <!--START:IDENTITY-->
 ```text
 whoami     Simeet Nayan | simeetnayan81
-role       Software Engineer @ Wells Fargo | Specialist @ xAI
+role       ML Research Engineer @ Truth Audit Labs | ex-SWE @ Wells Fargo
 base       Bengaluru, India
-focus      open source | machine learning | ML systems
+focus      AI assurance | safety | alignment | reliable development | ML systems and infra | open source
 now        noface  |  VectorSwift  |  rlx-swift
 oss        pytorch/rl  |  mlx
 updated    2026-12-06 07:43 UTC

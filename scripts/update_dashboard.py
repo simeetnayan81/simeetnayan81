@@ -333,15 +333,15 @@ def write_activity_svg(path: Path) -> None:
 
 def build_identity(repos: list[dict], oss_names: list[str], now: datetime) -> str:
     active = [repo["name"] for repo in repos[:3]]
-    now_line = "  |  ".join(active) if active else "building on-device ML systems"
+    now_line = "  |  ".join(active) if active else "building ML systems and infra"
     oss_line = "  |  ".join(oss_names[:4]) if oss_names else "pytorch/rl  |  mlx"
     stamp = now.strftime("%Y-%m-%d %H:%M UTC")
     return (
         "```text\n"
         f"whoami     Simeet Nayan | {USERNAME}\n"
-        "role       Software Engineer @ Wells Fargo | Specialist @ xAI\n"
+        "role       ML Research Engineer @ Truth Audit Labs | ex-SWE @ Wells Fargo\n"
         "base       Bengaluru, India\n"
-        "focus      open source | machine learning | ML systems\n"
+        "focus      AI assurance | safety | alignment | reliable development | ML systems and infra | open source\n"
         f"now        {now_line}\n"
         f"oss        {oss_line}\n"
         f"updated    {stamp}\n"
